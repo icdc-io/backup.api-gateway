@@ -1,0 +1,47 @@
+{
+  "backend": "http://backup:3000",
+  "endpoints": [
+    {
+      "methods": [
+        "POST"
+      ],
+      "endpoint": "v1/namespaces"
+    },
+    {
+      "methods": [
+        "GET"
+      ],
+      "endpoint": "v1/providers"
+    },
+    {
+      "methods": [
+        "GET", "POST"
+      ],
+      "endpoint": "v1/storages"
+    },
+    {
+      "methods": [
+        "GET", "PUT", "DELETE"
+      ],
+      "endpoint": "v1/storages/{id}"
+    },
+        {
+      "methods": [
+        "GET", "POST"
+      ],
+      "endpoint": "v1/schedules"
+    },
+    {
+      "methods": [
+        "GET", "PUT", "DELETE"
+      ],
+      "endpoint": "v1/schedules/{id}"
+    },
+    {
+      "methods": [
+        "GET"
+      ],
+      "endpoint": "v1/jobs"
+    }
+  ]
+}
